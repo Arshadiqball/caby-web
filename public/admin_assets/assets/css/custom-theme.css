@@ -1,0 +1,384 @@
+:root, [data-bs-theme=light] {
+    --vz-primary: #FCCE0B;
+    --vz-secondary: #3577f1;
+    --vz-success: #0ab39c;
+    --vz-info: #299cdb;
+    --vz-warning: #f7b84b;
+    --vz-danger: #f06548;
+    --vz-light: #f3f6f9;
+    --vz-dark: #000200;
+    --vz-primary-rgb: 252,206,11;
+    --vz-secondary-rgb: 53,119,241;
+    --vz-success-rgb: 10,179,156;
+    --vz-info-rgb: 41,156,219;
+    --vz-warning-rgb: 247,184,75;
+    --vz-danger-rgb: 240,101,72;
+    --vz-light-rgb: 243,246,249;
+    --vz-dark-rgb: 33,37,41;
+    --vz-border-radius: 0.65rem;
+    --vz-primary-light: #ffe67d;
+    --vz-topbar-search-bg: #fff2bc;
+}
+[data-theme=default][data-sidebar=dark] {
+    --vz-vertical-menu-title-color: #9E9E9E;
+    --vz-vertical-menu-item-color: #f3f6f9;
+}
+[data-theme=default]{
+    --vz-header-item-sub-color: #000200;
+}
+.navbar-menu {
+    background: var(--vz-dark);
+}
+.dashboadr-map-live-view .gmaps{
+    height: 400px;
+}
+.btn-danger {
+    --vz-btn-bg: var(--vz-primary);
+    --vz-btn-border-color: var(--vz-primary);
+    --vz-btn-disabled-bg: var(--vz-primary);
+    --vz-btn-disabled-border-color: var(--vz-primary);
+}
+.card {
+    --vz-card-border-radius: var(--vz-border-radius);
+    --vz-card-inner-border-radius: var(--vz-border-radius);
+    --vz-card-group-margin: calc(var(--vz-grid-gutter-width) * 0.5);
+    border-radius: var(--vz-card-border-radius);
+}
+#page-topbar,
+.header-main{
+    background-color: var(--vz-primary);
+}
+.hamburger-icon span {
+    background-color: var(--vz-header-item-sub-color);
+}
+@media (min-width: 768px){
+    .topbar-user {
+        background-color: var(--vz-primary-light);
+    }
+}
+.app-search .form-control {
+    color: var(--vz-topbar-search-color);
+}
+.navbar-header .user-name-sub-text {
+    color: #727272;
+}
+.btn-soft-primary {
+    --vz-btn-color: var(--vz-dark);
+    --vz-btn-bg: var(--vz-primary);
+}
+.custom-cabby-icon{
+    background: url(../images/cabby-sidebar-icon.png);
+    width: 28px;
+    height: 28px;
+    background-size: 22px;
+    background-repeat: no-repeat;
+    background-position: -2px center;
+}
+.auth-one-bg .bg-overlay {
+    background: -webkit-gradient(linear,left top,right top,from(var(--vz-primary-text-emphasis)),to(var(--vz-primary)));
+    background: linear-gradient(to right, #ffe25c, var(--vz-primary));
+    opacity: .9;
+}
+.shape>svg {
+    fill: var(--vz-dark);
+}
+.full-screen-view{
+    min-height: 700px;
+}
+.image-upload-area .avatar-custom{
+    width: 100%;
+    height: 6rem;
+}
+.image-upload-area{
+
+}
+.iti{
+    width: 100%;
+}
+
+
+.error {
+    display: block;
+    color: #dc3545;
+    font-size: 0.670rem;
+    margin-top: 5px;
+}
+
+#vehicleMakesTable .table .form-check {
+    text-align: center;
+}
+#vehicleMakesTable,#vehicleTypesTable, .form-check.form-switch {
+    text-align: center;
+}
+
+
+
+#vehicleMakesTable,#vehicleTypesTable,.list-inline {
+    padding-left: revert;
+}
+
+
+#vehicleMakesTable, .hstack{
+    display: inline-table;
+}
+
+.btn.btn-primary:hover {
+    color: var(--vz-btn-hover-color);
+    background-color: #000000;
+    border-color: var(--vz-btn-hover-border-color);
+}
+
+/*********************** file preview ***********************/
+/* Styling for the file input container */
+.file-upload-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+/* Styling for the file input */
+#file-upload {
+    position: relative;
+    z-index: 1;
+    background-color: transparent;
+}
+
+/* Styling for the preview container */
+.preview-container {
+    position: relative;
+    /* position: absolute;
+    top: 28px;
+    right: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    z-index: 2;
+    border-radius: 0px 12px 12px 0px; */
+}
+
+.preview-container .delete-icon{
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #FCCE0B;
+    color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.preview-container img{
+    width: 105px;
+    height: 105px;
+    object-fit: contain;
+    /* object-fit: cover; */
+    max-width: 100%;
+    /* background-color: #fff2bc; */
+    border: 2px solid #FCCE0B;
+    /* box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px; */
+    border-radius: 10px;
+    margin-top: 5px;
+    background: #fff;
+}
+
+/* Styling for the image preview */
+.preview-image {
+    /* max-width: 65px; */
+    /* max-height: 100px; */
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    border-radius: inherit;
+    border-radius: 5px;
+}
+
+/* Hover zoom effect for the image preview */
+/* .preview-image:hover {
+    transform: scale(1.15);
+    border-radius: 0;
+    border-radius: 5px;
+} */
+
+/* Styling for the PDF button */
+.view-pdf-button {
+    margin-top: 5px;
+}
+/********** end of file preview **************************************/
+.swal2-confirm.custom-ok-button-class {
+    background-color: #FCCE0B; /* Red background */
+    color: #ffffff;           /* White text */
+    border-color: #FCCE0B;
+    border: 0;
+    border-radius:0.65rem;
+    padding: 0.5rem 0.9rem;
+    font-size: 0.8125rem;
+    box-shadow: none !important;
+    outline: 0 !important;
+    /*--vz-btn-bg: var(--vz-primary);
+    --vz-btn-border-color: var(--vz-primary);
+    --vz-btn-hover-bg: var(--vz-primary-text-emphasis);
+    --vz-btn-hover-border-color: var(--vz-primary-text-emphasis);
+    --vz-btn-focus-shadow-rgb: var(--vz-primary-rgb);
+    --vz-btn-active-bg: var(--vz-primary-text-emphasis);
+    --vz-btn-active-border-color: var(--vz-primary-text-emphasis);
+    --vz-btn-disabled-bg: var(--vz-primary);
+    --vz-btn-disabled-border-color: var(--vz-primary);*/
+}
+
+/* Add hover styles */
+.swal2-confirm.custom-ok-button-class:hover {
+    background-color: #000000; /* Darker red on hover */
+}
+
+
+.overlay-link{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+
+.card-body .table-responsive.table-card{
+    margin: 0 !important;
+}
+
+
+.navbar-menu .navbar-nav .nav-sm .nav-link.active, .navbar-menu .navbar-nav .nav-link.active {
+    color: #FCCE0B ;
+}
+
+div:where(.swal2-container) button:where(.swal2-styled).swal2-cancel {
+    background-color: #000000;
+}
+
+.swal2-cancel:hover{
+    background-color: #FCCE0B ;
+}
+
+
+
+#previewModal #modal-content img{
+    max-width: 200px !important;
+    /* max-width: 500px !important; */
+    /* height: 500px !important; */
+    width: 100%;
+    /* object-fit: cover; */
+    object-fit: cover;
+    /* aspect-ratio: 3 / 2;
+
+}
+
+.swal2-icon{
+    border: 0 !important;
+}
+
+
+div:where(.swal2-container).swal2-center>.swal2-popup{
+    max-width: 320px;
+    border-radius: 0.65rem;
+    padding-bottom: 15px;
+    /* height: 400px; */
+}
+
+div:where(.swal2-container).swal2-center>.swal2-popup{
+    max-width: 340px;
+    border-radius: 0.65rem;
+    padding-bottom: 15px;
+}
+
+.swal2-icon{
+    margin-top: -20px;
+    height: auto;
+    line-height: normal;
+    font-size: inherit;
+    border: 0 !important;
+}
+
+.swal2-icon-content img{
+    width: 40px;
+    height: 40px;
+}
+
+div:where(.swal2-container) div:where(.swal2-actions){
+    margin-top: 5px !important;
+
+}
+
+div:where(.swal2-container) .swal2-html-container, .swal2-html-container{
+    font-size: 1em;
+    margin-top: 0;
+}
+
+
+
+.swal2-cancel.custom-cancel-button-class {
+    background-color: #000000; /* Red background */
+    color: #ffffff;           /* White text */
+    border-color: #000000;
+    border: 0;
+    border-radius:0.65rem;
+    padding: 0.5rem 0.9rem;
+    font-size: 0.8125rem;
+    box-shadow: none !important;
+    outline: 0 !important;
+    /*--vz-btn-bg: var(--vz-primary);
+    --vz-btn-border-color: var(--vz-primary);
+    --vz-btn-hover-bg: var(--vz-primary-text-emphasis);
+    --vz-btn-hover-border-color: var(--vz-primary-text-emphasis);
+    --vz-btn-focus-shadow-rgb: var(--vz-primary-rgb);
+    --vz-btn-active-bg: var(--vz-primary-text-emphasis);
+    --vz-btn-active-border-color: var(--vz-primary-text-emphasis);
+    --vz-btn-disabled-bg: var(--vz-primary);
+    --vz-btn-disabled-border-color: var(--vz-primary);*/
+}
+
+/* Add hover styles */
+.swal2-cancel.custom-cancel-button-class:hover {
+    background-color: #FCCE0B; /* Darker red on hover */
+}
+
+div.dt-container .dt-input{
+    background-color: var(--vz-input-bg-custom) !important;
+    background-clip: padding-box;
+    border: var(--vz-border-width) solid var(--vz-input-border-custom) !important;
+    border-radius: 10px !important;
+    margin-right: 10px;
+    padding-right: 10px !important;
+    padding-left: 5px !important;
+    outline: 0 !important;
+    height: 37.5px !important;
+}
+
+.swal2-timer-progress-bar {
+    background-color: #FCCE0B;
+}
+
+
+
+.line-limit-1 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1; /* number of lines to show */
+            line-clamp: 1;
+    -webkit-box-orient: vertical;
+ }
+
+
+ #previewModal .modal-dialog .modal-content{
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 280px !important;
+ }
+
+
+.btn-dark:hover {
+    background-color: #FCCE0B;
+    color: #ffffff;
+    border-color: #FCCE0B;
+}
